@@ -16,7 +16,7 @@
     <version>1.2-SNAPSHOT</version>
 
     <properties>
-        <kotlin.version>${project.version}</kotlin.version>
+        <kotlin.version>1.6.0</kotlin.version>
         <antlr.version>4.5.3</antlr.version>
         <idl2k.deploy.skip>true</idl2k.deploy.skip>
     </properties>
@@ -36,7 +36,7 @@
         <dependency>
             <groupId>org.jsoup</groupId>
             <artifactId>jsoup</artifactId>
-            <version>1.8.2</version>
+            <version>1.15.3</version>
         </dependency>
     </dependencies>
 
